@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>موسوعة السيارات — كل شركة، كل موديل</title>
+  <meta name="description" content="موسوعة شاملة لكل شركات وموديلات السيارات مع محرك بحث ذكي وسنوات الإنتاج." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        موسوعة السيارات
+      </a>
+      <div style="display:flex; align-items:center; gap:20px;">
+     <span class="brand-mark" aria-hidden="true"></span> <a href="glass-guide.html" class="glass-guide-link">
+  دليل زجاج السيارات
+</a>
+        <span></span>
+        <span></span>
+                <span></span>
+
+                        <span></span>
+
+        <div class="header-stat" id="header-makes-count">164 شركة · 2621 موديل</div>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="wrap">
+      <p class="eyebrow">دليل السيارات الشامل</p>
+      <img
+                src="DR Khaled.png"
+                alt="DR Khaled Logo"
+               class="page-left-image">
+            
+      <h1>كل شركة سيارات، <span>وكل موديل عرفته</span>، في مكان واحد</h1>
+      <p class="lede">
+        ابحث بالاسم عن أي سيارة، أو اضغط على اسم أي شركة تحت لتفتح صفحتها
+        الخاصة بكل موديلاتها وإصداراتها وسنوات إنتاجها.
+      </p>
+      
+
+      <div class="odometers">
+        <div class="odometer-card">
+          <div class="odometer-reels" id="reel-makes" aria-hidden="true">
+            <span class="reel">1</span><span class="reel">6</span><span class="reel">4</span>
+          </div>
+          <div class="odometer-meta">
+            <span class="label">شركة مصنّعة</span>
+            <span class="sub">MANUFACTURERS</span>
+          </div>
+        </div>
+        <div class="odometer-card">
+          <div class="odometer-reels" id="reel-models" aria-hidden="true">
+            <span class="reel">2</span><span class="reel">6</span><span class="reel">2</span><span class="reel">1</span>
+          </div>
+          <div class="odometer-meta">
+            <span class="label">موديل مسجّل</span>
+            <span class="sub">MODELS LOGGED</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="search-console" role="search">
+        <div class="search-field">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input
+            type="text"
+            id="search-input"
+            placeholder="ابحث عن أي سيارة… مثل Golf أو Range Rover"
+            autocomplete="off"
+            role="combobox"
+            aria-expanded="false"
+            aria-controls="search-results"
+          />
+          <span class="search-hint">Esc</span>
+        </div>
+        <div class="search-results" id="search-results" role="listbox" aria-label="نتائج البحث"></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="filters-bar">
+    <div class="wrap filters-row">
+      <div class="chip-group" id="filter-chips"></div>
+      <span class="results-count" id="results-count"></span>
+      <div class="alpha-strip" id="alpha-strip" aria-label="فلترة حسب الحرف الأول"></div>
+    </div>
+  </div>
+
+  <main class="makes-section">
+    <div class="wrap">
+      <h2 class="section-title">كل الشركات المصنّعة</h2>
+      <p class="section-sub">اضغط على اسم أي شركة لفتح صفحتها الكاملة بكل موديلاتها.</p>
+      <div class="makes-grid" id="makes-grid">
+        <a class="make-box" href="brands/AC.html" data-make="AC">AC</a>
+        <a class="make-box" href="brands/Acura.html" data-make="Acura">Acura</a>
+        <a class="make-box" href="brands/Alfa-Romeo.html" data-make="Alfa Romeo">Alfa Romeo</a>
+        <a class="make-box" href="brands/Alpine.html" data-make="Alpine">Alpine</a>
+        <a class="make-box" href="brands/Arcfox.html" data-make="Arcfox">Arcfox</a>
+        <a class="make-box" href="brands/Ariel.html" data-make="Ariel">Ariel</a>
+        <a class="make-box" href="brands/Aro.html" data-make="Aro">Aro</a>
+        <a class="make-box" href="brands/Artega.html" data-make="Artega">Artega</a>
+        <a class="make-box" href="brands/Aston-Martin.html" data-make="Aston Martin">Aston Martin</a>
+        <a class="make-box" href="brands/Audi.html" data-make="Audi">Audi</a>
+        <a class="make-box" href="brands/Aurus.html" data-make="Aurus">Aurus</a>
+        <a class="make-box" href="brands/BAIC.html" data-make="BAIC">BAIC</a>
+        <a class="make-box" href="brands/Bentley.html" data-make="Bentley">Bentley</a>
+        <a class="make-box" href="brands/Bestune.html" data-make="Bestune">Bestune</a>
+        <a class="make-box" href="brands/BMW.html" data-make="BMW">BMW</a>
+        <a class="make-box" href="brands/Borgward.html" data-make="Borgward">Borgward</a>
+        <a class="make-box" href="brands/Brilliance.html" data-make="Brilliance">Brilliance</a>
+        <a class="make-box" href="brands/Bristol.html" data-make="Bristol">Bristol</a>
+        <a class="make-box" href="brands/Bufori.html" data-make="Bufori">Bufori</a>
+        <a class="make-box" href="brands/Bugatti.html" data-make="Bugatti">Bugatti</a>
+        <a class="make-box" href="brands/Buick.html" data-make="Buick">Buick</a>
+        <a class="make-box" href="brands/BYD.html" data-make="BYD">BYD</a>
+        <a class="make-box" href="brands/Cadillac.html" data-make="Cadillac">Cadillac</a>
+        <a class="make-box" href="brands/Caterham.html" data-make="Caterham">Caterham</a>
+        <a class="make-box" href="brands/Changan.html" data-make="Changan">Changan</a>
+        <a class="make-box" href="brands/Chery.html" data-make="Chery">Chery</a>
+        <a class="make-box" href="brands/Chevrolet.html" data-make="Chevrolet">Chevrolet</a>
+        <a class="make-box" href="brands/Chrysler.html" data-make="Chrysler">Chrysler</a>
+        <a class="make-box" href="brands/Citro-n.html" data-make="Citroën">Citroën</a>
+        <a class="make-box" href="brands/Cupra.html" data-make="Cupra">Cupra</a>
+        <a class="make-box" href="brands/Dacia.html" data-make="Dacia">Dacia</a>
+        <a class="make-box" href="brands/Daewoo.html" data-make="Daewoo">Daewoo</a>
+        <a class="make-box" href="brands/Daihatsu.html" data-make="Daihatsu">Daihatsu</a>
+        <a class="make-box" href="brands/Datsun.html" data-make="Datsun">Datsun</a>
+        <a class="make-box" href="brands/DMC.html" data-make="DMC">DMC</a>
+        <a class="make-box" href="brands/Dodge.html" data-make="Dodge">Dodge</a>
+        <a class="make-box" href="brands/Dongfeng.html" data-make="Dongfeng">Dongfeng</a>
+        <a class="make-box" href="brands/Donkervoort.html" data-make="Donkervoort">Donkervoort</a>
+        <a class="make-box" href="brands/DR.html" data-make="DR">DR</a>
+        <a class="make-box" href="brands/DS.html" data-make="DS">DS</a>
+        <a class="make-box" href="brands/Eagle.html" data-make="Eagle">Eagle</a>
+        <a class="make-box" href="brands/El-Nasr.html" data-make="El Nasr">El Nasr</a>
+        <a class="make-box" href="brands/Ferrari.html" data-make="Ferrari">Ferrari</a>
+        <a class="make-box" href="brands/Fiat.html" data-make="Fiat">Fiat</a>
+        <a class="make-box" href="brands/Fisker.html" data-make="Fisker">Fisker</a>
+        <a class="make-box" href="brands/Ford.html" data-make="Ford">Ford</a>
+        <a class="make-box" href="brands/Foton.html" data-make="Foton">Foton</a>
+        <a class="make-box" href="brands/FSO.html" data-make="FSO">FSO</a>
+        <a class="make-box" href="brands/GAC.html" data-make="GAC">GAC</a>
+        <a class="make-box" href="brands/GAZ.html" data-make="GAZ">GAZ</a>
+        <a class="make-box" href="brands/Geely.html" data-make="Geely">Geely</a>
+        <a class="make-box" href="brands/Genesis.html" data-make="Genesis">Genesis</a>
+        <a class="make-box" href="brands/GMC.html" data-make="GMC">GMC</a>
+        <a class="make-box" href="brands/Gordon-Murray-Automotive.html" data-make="Gordon Murray Automotive">Gordon Murray Automotive</a>
+        <a class="make-box" href="brands/Great-Wall.html" data-make="Great Wall">Great Wall</a>
+        <a class="make-box" href="brands/GTA.html" data-make="GTA">GTA</a>
+        <a class="make-box" href="brands/Haval.html" data-make="Haval">Haval</a>
+        <a class="make-box" href="brands/Hindustan.html" data-make="Hindustan">Hindustan</a>
+        <a class="make-box" href="brands/Holden.html" data-make="Holden">Holden</a>
+        <a class="make-box" href="brands/Honda.html" data-make="Honda">Honda</a>
+        <a class="make-box" href="brands/Hongqi.html" data-make="Hongqi">Hongqi</a>
+        <a class="make-box" href="brands/Hummer.html" data-make="Hummer">Hummer</a>
+        <a class="make-box" href="brands/Hyundai.html" data-make="Hyundai">Hyundai</a>
+        <a class="make-box" href="brands/Ineos.html" data-make="Ineos">Ineos</a>
+        <a class="make-box" href="brands/Infiniti.html" data-make="Infiniti">Infiniti</a>
+        <a class="make-box" href="brands/Iran-Khodro.html" data-make="Iran Khodro">Iran Khodro</a>
+        <a class="make-box" href="brands/Isuzu.html" data-make="Isuzu">Isuzu</a>
+        <a class="make-box" href="brands/JAC.html" data-make="JAC">JAC</a>
+        <a class="make-box" href="brands/Jaguar.html" data-make="Jaguar">Jaguar</a>
+        <a class="make-box" href="brands/Jeep.html" data-make="Jeep">Jeep</a>
+        <a class="make-box" href="brands/Jetour.html" data-make="Jetour">Jetour</a>
+        <a class="make-box" href="brands/Karma.html" data-make="Karma">Karma</a>
+        <a class="make-box" href="brands/KGM.html" data-make="KGM">KGM</a>
+        <a class="make-box" href="brands/Kia.html" data-make="Kia">Kia</a>
+        <a class="make-box" href="brands/Koenigsegg.html" data-make="Koenigsegg">Koenigsegg</a>
+        <a class="make-box" href="brands/KTM.html" data-make="KTM">KTM</a>
+        <a class="make-box" href="brands/Lada.html" data-make="Lada">Lada</a>
+        <a class="make-box" href="brands/Lamborghini.html" data-make="Lamborghini">Lamborghini</a>
+        <a class="make-box" href="brands/Lancia.html" data-make="Lancia">Lancia</a>
+        <a class="make-box" href="brands/Land-Rover.html" data-make="Land Rover">Land Rover</a>
+        <a class="make-box" href="brands/Leapmotor.html" data-make="Leapmotor">Leapmotor</a>
+        <a class="make-box" href="brands/Lexus.html" data-make="Lexus">Lexus</a>
+        <a class="make-box" href="brands/Li-Auto.html" data-make="Li Auto">Li Auto</a>
+        <a class="make-box" href="brands/Lightyear.html" data-make="Lightyear">Lightyear</a>
+        <a class="make-box" href="brands/Lincoln.html" data-make="Lincoln">Lincoln</a>
+        <a class="make-box" href="brands/Lotus.html" data-make="Lotus">Lotus</a>
+        <a class="make-box" href="brands/Lucid.html" data-make="Lucid">Lucid</a>
+        <a class="make-box" href="brands/Lynk-Co.html" data-make="Lynk & Co">Lynk & Co</a>
+        <a class="make-box" href="brands/Mahindra.html" data-make="Mahindra">Mahindra</a>
+        <a class="make-box" href="brands/Marussia.html" data-make="Marussia">Marussia</a>
+        <a class="make-box" href="brands/Maruti-Suzuki.html" data-make="Maruti Suzuki">Maruti Suzuki</a>
+        <a class="make-box" href="brands/Maserati.html" data-make="Maserati">Maserati</a>
+        <a class="make-box" href="brands/Maybach.html" data-make="Maybach">Maybach</a>
+        <a class="make-box" href="brands/Mazda.html" data-make="Mazda">Mazda</a>
+        <a class="make-box" href="brands/McLaren.html" data-make="McLaren">McLaren</a>
+        <a class="make-box" href="brands/Mercedes-AMG.html" data-make="Mercedes-AMG">Mercedes-AMG</a>
+        <a class="make-box" href="brands/Mercedes-Benz.html" data-make="Mercedes-Benz">Mercedes-Benz</a>
+        <a class="make-box" href="brands/Mercury.html" data-make="Mercury">Mercury</a>
+        <a class="make-box" href="brands/MG.html" data-make="MG">MG</a>
+        <a class="make-box" href="brands/MINI.html" data-make="MINI">MINI</a>
+        <a class="make-box" href="brands/Mitsubishi.html" data-make="Mitsubishi">Mitsubishi</a>
+        <a class="make-box" href="brands/Morgan.html" data-make="Morgan">Morgan</a>
+        <a class="make-box" href="brands/Moskvitch.html" data-make="Moskvitch">Moskvitch</a>
+        <a class="make-box" href="brands/NIO.html" data-make="NIO">NIO</a>
+        <a class="make-box" href="brands/Nissan.html" data-make="Nissan">Nissan</a>
+        <a class="make-box" href="brands/Oldsmobile.html" data-make="Oldsmobile">Oldsmobile</a>
+        <a class="make-box" href="brands/Omoda.html" data-make="Omoda">Omoda</a>
+        <a class="make-box" href="brands/Opel.html" data-make="Opel">Opel</a>
+        <a class="make-box" href="brands/Ora.html" data-make="Ora">Ora</a>
+        <a class="make-box" href="brands/Pagani.html" data-make="Pagani">Pagani</a>
+        <a class="make-box" href="brands/Panoz.html" data-make="Panoz">Panoz</a>
+        <a class="make-box" href="brands/Perodua.html" data-make="Perodua">Perodua</a>
+        <a class="make-box" href="brands/Peugeot.html" data-make="Peugeot">Peugeot</a>
+        <a class="make-box" href="brands/Pininfarina.html" data-make="Pininfarina">Pininfarina</a>
+        <a class="make-box" href="brands/Plymouth.html" data-make="Plymouth">Plymouth</a>
+        <a class="make-box" href="brands/Polestar.html" data-make="Polestar">Polestar</a>
+        <a class="make-box" href="brands/Pontiac.html" data-make="Pontiac">Pontiac</a>
+        <a class="make-box" href="brands/Porsche.html" data-make="Porsche">Porsche</a>
+        <a class="make-box" href="brands/Proton.html" data-make="Proton">Proton</a>
+        <a class="make-box" href="brands/Qoros.html" data-make="Qoros">Qoros</a>
+        <a class="make-box" href="brands/Ram.html" data-make="Ram">Ram</a>
+        <a class="make-box" href="brands/Renault.html" data-make="Renault">Renault</a>
+        <a class="make-box" href="brands/Rimac.html" data-make="Rimac">Rimac</a>
+        <a class="make-box" href="brands/Rivian.html" data-make="Rivian">Rivian</a>
+        <a class="make-box" href="brands/Rolls-Royce.html" data-make="Rolls-Royce">Rolls-Royce</a>
+        <a class="make-box" href="brands/Rover.html" data-make="Rover">Rover</a>
+        <a class="make-box" href="brands/Saab.html" data-make="Saab">Saab</a>
+        <a class="make-box" href="brands/Saipa.html" data-make="Saipa">Saipa</a>
+        <a class="make-box" href="brands/Saleen.html" data-make="Saleen">Saleen</a>
+        <a class="make-box" href="brands/Samsung.html" data-make="Samsung">Samsung</a>
+        <a class="make-box" href="brands/Santana.html" data-make="Santana">Santana</a>
+        <a class="make-box" href="brands/Saturn.html" data-make="Saturn">Saturn</a>
+        <a class="make-box" href="brands/Scion.html" data-make="Scion">Scion</a>
+        <a class="make-box" href="brands/Scout.html" data-make="Scout">Scout</a>
+        <a class="make-box" href="brands/SEAT.html" data-make="SEAT">SEAT</a>
+        <a class="make-box" href="brands/Smart.html" data-make="Smart">Smart</a>
+        <a class="make-box" href="brands/Speranza.html" data-make="Speranza">Speranza</a>
+        <a class="make-box" href="brands/Spyker.html" data-make="Spyker">Spyker</a>
+        <a class="make-box" href="brands/SsangYong.html" data-make="SsangYong">SsangYong</a>
+        <a class="make-box" href="brands/Subaru.html" data-make="Subaru">Subaru</a>
+        <a class="make-box" href="brands/Suzuki.html" data-make="Suzuki">Suzuki</a>
+        <a class="make-box" href="brands/Tank.html" data-make="Tank">Tank</a>
+        <a class="make-box" href="brands/Tata.html" data-make="Tata">Tata</a>
+        <a class="make-box" href="brands/Tesla.html" data-make="Tesla">Tesla</a>
+        <a class="make-box" href="brands/Togg.html" data-make="Togg">Togg</a>
+        <a class="make-box" href="brands/Toyota.html" data-make="Toyota">Toyota</a>
+        <a class="make-box" href="brands/Trabant.html" data-make="Trabant">Trabant</a>
+        <a class="make-box" href="brands/TVR.html" data-make="TVR">TVR</a>
+        <a class="make-box" href="brands/UAZ.html" data-make="UAZ">UAZ</a>
+        <a class="make-box" href="brands/Vauxhall.html" data-make="Vauxhall">Vauxhall</a>
+        <a class="make-box" href="brands/VinFast.html" data-make="VinFast">VinFast</a>
+        <a class="make-box" href="brands/Volkswagen.html" data-make="Volkswagen">Volkswagen</a>
+        <a class="make-box" href="brands/Volvo.html" data-make="Volvo">Volvo</a>
+        <a class="make-box" href="brands/Wartburg.html" data-make="Wartburg">Wartburg</a>
+        <a class="make-box" href="brands/Wiesmann.html" data-make="Wiesmann">Wiesmann</a>
+        <a class="make-box" href="brands/Wuling.html" data-make="Wuling">Wuling</a>
+        <a class="make-box" href="brands/Xiaomi.html" data-make="Xiaomi">Xiaomi</a>
+        <a class="make-box" href="brands/XPeng.html" data-make="XPeng">XPeng</a>
+        <a class="make-box" href="brands/Yugo.html" data-make="Yugo">Yugo</a>
+        <a class="make-box" href="brands/Zastava.html" data-make="Zastava">Zastava</a>
+        <a class="make-box" href="brands/Zeekr.html" data-make="Zeekr">Zeekr</a>
+        <a class="make-box" href="brands/Zender.html" data-make="Zender">Zender</a>
+        <a class="make-box" href="brands/Zenvo.html" data-make="Zenvo">Zenvo</a>
+        <a class="make-box" href="brands/koda.html" data-make="Škoda">Škoda</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; width:100%;">
+      <span>موسوعة السيارات — بيانات مرجعية لمشجّعي السيارات</span>
+      <span>164 شركة · 2621 موديل</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
